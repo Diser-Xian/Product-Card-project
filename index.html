@@ -5,32 +5,55 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
+  <link  href="style.css" rel="stylesheet">
   <title>Frontend Mentor | Product preview card component</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
 <body>
 
-  Perfume
+  <main>
+    
+    <section>
+      <video controls src="images/waguri_op_vid.mp4" style="display: none;" id="op_video"></video>
 
-  Gabrielle Essence Eau De Parfum
+      <img src="images/image-product-desktop.jpg" alt="Product image" id="image_desktop">
+      <!-- <img src="images/image-product-mobile.jpg" alt="Product image"  style="display: none;" id="image_mobile"> -->
+    </section>
 
-  A floral, solar and voluptuous interpretation composed by Olivier Polge, 
-  Perfumer-Creator for the House of CHANEL.
+   <article>
+      <header>
+      <p id="product_type">Perfume</p>
+      <h1 id="header_title">
+        Gabrielle Essence Eau De Parfum
+      </h1>
 
-  $149.99
-  $169.99
+      <p id="description">  
+        A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+        Perfumer-Creator for the House of CHANEL.
+      </p>
+      </header>
 
-  Add to Cart
-  
+      <div id="prices">
+        <h1 id="discount_price">$149.99</h1>
+        <p id="original_price">$169.99</p>
+      </div>
+
+      <button id="add_to_cart_btn">
+        <img src="images/icon-cart.svg" alt="cart icon">
+        <p>Add to Cart</p>
+      </button>
+
+      <!-- <audio src="images/waguri_op_song.mp3" style="display: none;" id="audio_song"></audio> -->
+      <!-- <video src="images/waguri_op_vid.mp4" style="display: none;" id="op_video"></video> -->
+    </article>
+  </main>
+
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
+    Coded by <a href="#">Diser Xian</a>.
   </footer>
+
+
+  <script src="script.js"></script>
 </body>
 </html>
